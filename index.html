@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raksha Prashanth - Online Resume</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for smooth scrolling and clean font */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            color: #1f2937;
+        }
+        .nav-link:hover {
+            color: #3b82f6;
+        }
+        .section-padding {
+            padding: 4rem 1rem;
+            min-height: 100vh;
+        }
+        /* Custom highlight for education/project details */
+        .detail-card {
+            transition: all 0.3s ease-in-out;
+        }
+        .detail-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body id="top">
+
+    <!-- Header and Navigation Bar -->
+    <header class="bg-white shadow-lg fixed top-0 w-full z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Name -->
+                <a href="#hero" class="text-2xl font-bold text-gray-800 hover:text-blue-600 transition duration-300">
+                    Raksha Prashanth
+                </a>
+                <!-- Navigation Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="#hero" class="nav-link text-gray-600 px-3 py-2 text-sm font-medium transition duration-150 ease-in-out">Home</a>
+                    <a href="#bio-data" class="nav-link text-gray-600 px-3 py-2 text-sm font-medium transition duration-150 ease-in-out">Bio-Data</a>
+                    <a href="#resume" class="nav-link text-gray-600 px-3 py-2 text-sm font-medium transition duration-150 ease-in-out">Resume</a>
+                    <a href="#skills" class="nav-link text-gray-600 px-3 py-2 text-sm font-medium transition duration-150 ease-in-out">Skills & Projects</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="sm:hidden">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-expanded="false">
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div class="sm:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#hero" class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="hideMobileMenu()">Home</a>
+                <a href="#bio-data" class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="hideMobileMenu()">Bio-Data</a>
+                <a href="#resume" class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="hideMobileMenu()">Resume</a>
+                <a href="#skills" class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="hideMobileMenu()">Skills & Projects</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-7xl mx-auto pt-16">
+
+        <!-- 1. Hero / Home Section -->
+        <section id="hero" class="section-padding flex items-center bg-white shadow-xl rounded-b-xl">
+            <div class="text-center mx-auto py-12">
+                <div class="w-32 h-32 mx-auto rounded-full overflow-hidden mb-6 border-4 border-blue-500 shadow-xl">
+                    <!-- Placeholder image - replace with actual profile photo -->
+                    <img src="https://placehold.co/128x128/94a3b8/ffffff?text=RP" alt="Raksha Prashanth Profile" class="w-full h-full object-cover">
+                </div>
+                <h1 class="text-5xl font-extrabold text-gray-900 mb-2">Hello, I'm Raksha Prashanth</h1>
+                <p class="text-2xl text-blue-600 font-medium mb-6">Computer Science Student | Web Enthusiast</p>
+                <p class="max-w-xl mx-auto text-gray-700 mb-8">
+                        A passionate and motivated Computer Science Student based in Davanagere.  I have a strong interest in web development and solving complex problems.  I enjoy learning new technologies and applying them to create innovative solutions.
+                </p>
+                <div class="space-x-4">
+                    <a href="#bio-data" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-sm text-white bg-blue-600 hover:bg-blue-700 transition duration-300">
+                        View Bio-Data
+                    </a>
+                    <a href="#resume" class="inline-flex items-center px-6 py-3 border border-blue-600 text-base font-medium rounded-full text-blue-600 bg-white hover:bg-blue-50 transition duration-300">
+                        See Resume
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Bio-Data Section -->
+        <section id="bio-data" class="section-padding bg-gray-50 flex items-center">
+            <div class="max-w-4xl mx-auto w-full">
+                <h2 class="text-4xl font-bold text-gray-800 mb-10 text-center border-b-4 border-blue-500 pb-3 inline-block mx-auto">
+                    Personal Bio-Data
+                </h2>
+                <div class="bg-white p-8 md:p-12 rounded-xl shadow-2xl">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-lg">
+                        <div class="p-3 bg-gray-100 rounded-lg">
+                            <span class="font-semibold text-gray-600 block">Full Name:</span>
+                            <span class="text-gray-800">Raksha Prashanth</span>
+                        </div>
+                        <div class="p-3 bg-gray-100 rounded-lg">
+                            <span class="font-semibold text-gray-600 block">Date of Birth:</span>
+                            <span class="text-gray-800">01-03-2005</span>
+                        </div>
+                        <div class="p-3 bg-gray-100 rounded-lg">
+                            <span class="font-semibold text-gray-600 block">Nationality:</span>
+                            <span class="text-gray-800">Indian</span>
+                        </div>
+                        <div class="p-3 bg-gray-100 rounded-lg">
+                            <span class="font-semibold text-gray-600 block">Languages Known:</span>
+                            <span class="text-gray-800">Kannada, English, Hindi, Telugu</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h3 class="text-2xl font-semibold text-blue-600 mb-4">Contact & Online Presence</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <span class="text-gray-600 mr-3">📧</span>
+                                <a href="mailto:samruddhi.s@example.com" class="text-blue-500 hover:underline">rakshaprashanth03@example.com</a>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-gray-600 mr-3">🔗</span>
+                                <a href="#" class="text-blue-500 hover:underline" target="_blank" rel="noopener noreferrer">linkedin.com/in/raksha-p</a>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-gray-600 mr-3">💻</span>
+                                <a href="#" class="text-blue-500 hover:underline" target="_blank" rel="noopener noreferrer">github.com/Raksha-P03</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Resume / Education Section -->
+        <section id="resume" class="section-padding bg-white flex items-center">
+            <div class="max-w-4xl mx-auto w-full">
+                <h2 class="text-4xl font-bold text-gray-800 mb-10 text-center border-b-4 border-blue-500 pb-3 inline-block mx-auto">
+                    My Academic Resume
+                </h2>
+
+                <h3 class="text-3xl font-semibold text-gray-700 mb-6">Education</h3>
+
+                <div class="space-y-6">
+                    <!-- Education 1 -->
+                    <div class="detail-card bg-gray-50 p-6 rounded-xl shadow-md border-l-4 border-blue-500">
+                        <h4 class="text-xl font-bold text-gray-800">B.E in Computer Science</h4>
+                        <p class="text-blue-600 font-medium">Visvesvaraya Technological University | Belagavi</p>
+                        <p class="text-sm text-gray-500">2023 - 2027 (Expected)</p>
+                    </div>
+
+                    <!-- Education 2 -->
+                    <div class="detail-card bg-gray-50 p-6 rounded-xl shadow-md border-l-4 border-blue-500">
+                        <h4 class="text-xl font-bold text-gray-800">Sir MV P.U College</h4>
+                        <p class="text-blue-600 font-medium">Karnataka Pre-University Education Board | Davanagere</p>
+                        <p class="text-sm text-gray-500">2023</p>
+                    </div>
+
+                    <!-- Education 3 -->
+                    <div class="detail-card bg-gray-50 p-6 rounded-xl shadow-md border-l-4 border-blue-500">
+                        <h4 class="text-xl font-bold text-gray-800">Chetana Olympiad School | Davangere</h4>
+                        <p class="text-blue-600 font-medium">Central Board of Secondary Education | Davanagere</p>
+                        <p class="text-sm text-gray-500">2021</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. Skills & Projects Section -->
+        <section id="skills" class="section-padding bg-gray-50 pt-20">
+            <div class="max-w-4xl mx-auto w-full">
+                <h2 class="text-4xl font-bold text-gray-800 mb-10 text-center border-b-4 border-blue-500 pb-3 inline-block mx-auto">
+                    Technical Skills & Projects
+                </h2>
+
+                <!-- Skills -->
+                <div class="bg-white p-8 rounded-xl shadow-2xl mb-12">
+                    <h3 class="text-3xl font-semibold text-gray-700 mb-6 border-b pb-2">Technical Skills</h3>
+                    <div class="space-y-4">
+                        <p>
+                            <span class="font-bold text-blue-600 mr-2">Programming Languages:</span> Python, Java, JavaScript, C
+                        </p>
+                        <p>
+                            <span class="font-bold text-blue-600 mr-2">Web Technologies:</span> HTML, CSS, JavaScript, React, Node.js, Tailwind CSS
+                        </p>
+                        <p>
+                            <span class="font-bold text-blue-600 mr-2">Databases:</span> MySQL, MongoDB
+                        </p>
+                        <p>
+                            <span class="font-bold text-blue-600 mr-2">Tools & Platforms:</span> Git, GitHub, VS Code
+                        </p>
+                    </div>
+                </div>
+                <!-- Projects -->
+                <div class="bg-white p-8 rounded-xl shadow-2xl">
+                    <h3 class="text-3xl font-semibold text-gray-700 mb-6 border-b pb-2">Key Projects</h3>
+                    <div class="space-y-8">
+                        <!-- Project 1 -->
+                        <div class="detail-card p-6 bg-blue-50 rounded-lg border-l-4 border-blue-600">
+                            <h4 class="text-xl font-bold text-gray-800 mb-1">Employee Payroll Management System</h4>
+                            <p class="text-gray-600 italic mb-3">A web application to help company to track and manage the salary of employees.</p>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                                <li>Developed using PHP, MySQL and Bootstrap.</li>
+                                <li>Implemented features like food/travel expences,monthly salary,login time, number of days absent.</li>
+                            </ul>
+                        </div>
+                        <!-- Project 2 -->
+                        <div class="detail-card p-6 bg-blue-50 rounded-lg border-l-4 border-blue-600">
+                            <h4 class="text-xl font-bold text-gray-800 mb-1">Indoor Navigation Prototype using Google AR Core</h4>
+                            <p class="text-gray-600 italic mb-3">A prototype application for indoor navigation using augmented reality.</p>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                                <li>Built with Unity and Google AR Core.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white p-6 text-center mt-12">
+        <p>&copy; 2025 Raksha Prashanth. All rights reserved.</p>
+        <a href="#top" class="text-blue-400 hover:text-blue-300 mt-2 block transition duration-300">Back to Top</a>
+    </footer>
+
+    <!-- JavaScript/jQuery for Interactivity -->
+    <script>
+        // 1. Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true' || false;
+            mobileMenuButton.setAttribute('aria-expanded', !isExpanded);
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Function to hide mobile menu on link click
+        function hideMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', 'false');
+        }
+
+        // 2. Simple Scroll Highlighting (using Intersection Observer)
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        const options = {
+            rootMargin: '-50% 0px -50% 0px' // Highlighting when section is roughly in the middle of the viewport
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    // Remove active class from all links
+                    navLinks.forEach(link => {
+                        link.classList.remove('text-blue-600', 'font-semibold', 'border-b-2', 'border-blue-600');
+                        link.classList.add('text-gray-600');
+                    });
+
+                    // Add active class to the corresponding link
+                    const targetId = entry.target.id;
+                    const activeLink = document.querySelector(`.nav-link[href="#${targetId}"]`);
+
+                    if (activeLink) {
+                        activeLink.classList.remove('text-gray-600');
+                        activeLink.classList.add('text-blue-600', 'font-semibold');
+
+                        // Optionally add a border for desktop view
+                        if (window.innerWidth >= 640) {
+                            activeLink.classList.add('border-b-2', 'border-blue-600');
+                        }
+                    }
+                }
+            });
+        }, options);
+
+        // Observe each main section
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+
+        // 3. jQuery Style Scroll to Top (Smooth Scroll) - Pure JS implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // Ensure mobile menu closes after selection
+                if (this.closest('#mobile-menu')) {
+                    hideMobileMenu();
+                }
+            });
+        });
+
+    </script>
+</body>
+</html>
